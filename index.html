@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Anime ID Generator</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Anime ID Generator</h1>
+
+    <div class="controls">
+      <input id="nameInput" placeholder="Type a name... (e.g. Akira)">
+      <button id="genBtn">Generate Status</button>
+    </div>
+
+    <div class="grid">
+      <!-- STATUS -->
+      <div id="statusArea">
+        <div id="statusWindow" class="status-window" aria-hidden="true">
+          <div class="status-header">
+            <div>
+              <div class="status-name" id="statusName">Name</div>
+              <div class="status-sub" id="statusSub">Race • Ability</div>
+            </div>
+            <div id="statusLevelBadge" style="text-align:right; font-weight:800; color:var(--accent);">Level: —</div>
+          </div>
+
+          <div id="statRows">
+            <!-- stat rows will be injected -->
+          </div>
+
+          <div class="status-meta" id="statusMeta">
+            <!-- meta -->
+          </div>
+        </div>
+      </div>
+
+      <!-- ID CARD -->
+      <div class="card-wrap">
+        <div id="idCard" class="id-card" style="display:none;" role="region" aria-label="Anime ID Card">
+          <div class="id-left">
+            <div class="org-box" id="orgBox">
+              <img id="orgLogo" src="" alt="org logo" style="display:none" />
+            </div>
+          </div>
+
+          <div class="id-right" id="idRight">
+            <div style="display:flex; gap:12px; align-items:center;">
+              <div style="flex:1">
+                <div class="alias" id="aliasText">Alias</div>
+                <div class="org-name" id="orgName">Organization</div>
+                <div class="title" id="titleText">Title</div>
+              </div>
+              <div class="diamond" id="diamondBadge">Lv</div>
+            </div>
+
+            <div class="meta-row">
+              <div class="race" id="raceText">Race: —</div>
+              <div class="alignment" id="alignText">Affiliation: —</div>
+            </div>
+
+            <div class="stat-list" id="statList">
+              <!-- two-column stat items -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="choiceModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <p>Would you like to join an Organization or go Solo?</p>
+      <div class="m-actions">
+        <button class="m-btn m-join" id="joinBtn">Join Organization</button>
+        <button class="m-btn m-solo" id="soloBtn">Go Solo</button>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
